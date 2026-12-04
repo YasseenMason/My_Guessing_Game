@@ -19,3 +19,9 @@ play_game(game_state)	Validates guesses, updates the counters, gives hints, and 
 
 Testing
 I played through winning and losing rounds and tried out-of-range guesses such as 1001 and -1. The game showed the range message and asked for another guess without using an attempt.
+
+
+
+## Presentation
+
+[Download my Number Guessing Game presentation](./Number_Guessing_Game_Updated.pptx)
